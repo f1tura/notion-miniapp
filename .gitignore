@@ -1,0 +1,25 @@
+# Секреты
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Системное
+.DS_Store
+Thumbs.db
+
+# Логи
+*.log
+
+# Virtualenv
+venv/
+.env/
+.venv/
